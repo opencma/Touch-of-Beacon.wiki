@@ -1,5 +1,3 @@
-# Food Block
-
 Touch of Beacon contains a variety of Food Blocks. These can be used to store food or as a [[beacon]] base.
 
 ## Craft
