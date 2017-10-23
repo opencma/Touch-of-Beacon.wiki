@@ -8,3 +8,7 @@ The fed effect is the core mechanic of Touch of Beacon. The effect, no matter ho
 - Level 4: 10 legs of food and saturation (allow running and 1.10+ rapid regen)
 
 While the effect is active the player's food should not go below the corresponding amount listed above.
+
+# Quenched
+
+The quenched effect is similar to the fed effect, except it applies to Tough as Nail's thirst levels.
